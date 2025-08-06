@@ -1,0 +1,1017 @@
+/* common css start*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 0.8;
+}
+ul,li{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+img{
+    vertical-align: middle;
+} 
+p{
+    margin: 0;
+    padding: 0;
+}
+@media (min-width: 1400px){
+    .container, .container-lg, .container-md, .container-sm, .container-xl {
+        max-width: 1400px;
+    }
+}
+
+/* common css end */
+/* navbar part start */
+#navbar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    width: 100%;
+    padding-top: 30px;
+}
+#navbar .nav-item a{
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 25px; 
+    text-transform: capitalize;
+    color: #29313D;
+    transition: all linear .4s;
+}
+#navbar .nav-item a:hover{
+    color: #FF5538;
+}
+#navbar .nav-item a i{
+    font-size: 15px;
+}
+#navbar .nav-item{
+    margin-right: 48px;
+}
+#navbar .nav-item:last-child{
+    margin-right: 0;
+}
+#navbar .nav-btn a{
+    padding: 14px 28px;
+    background-color: #FF5538;
+    border: 1px solid #FF5538;
+    color: #fff;
+    border-radius: 18px;
+    transition: all linear .4s;
+}
+#navbar .nav-btn a:hover{
+    background-color: transparent;
+    border: 1px solid #FF5538;
+    color: #FF5538;
+} 
+#navbar .drop {
+    margin-left: -1.5%; 
+    position: absolute;
+    width: 150px;
+    flex-direction: column;
+    background-color: transparent;
+    transition: .4s;
+    transform-origin: top;
+    transition-delay: .3s;
+    border-radius: 10px;
+    opacity: 0;
+    visibility: hidden;
+    transition: .4s;
+    transform: scaley(0);
+    transform-origin: top;
+    transition-delay: .10s;
+    cursor: pointer;
+}
+#navbar .nav-item{
+    transition: .4s;
+}
+#navbar .nav-item:hover .drop{
+    opacity: 1;
+    visibility: visible;
+    transform: scaley(1); 
+}
+#navbar  .drop li{
+    padding: 10px 10px;
+    margin-bottom: 10px;
+    background-color: #FD5F36; 
+    border: 1px solid #FD5F36;
+    border-radius: 10px;
+    transition: .4s;
+    text-align: center;
+} 
+#navbar  .drop li a{
+    margin-right: 10px; 
+    color: #fff;
+    transition: .4s;
+}
+#navbar  .drop li:hover{
+    background-color: transparent;
+    border: 1px solid #FD5F36;
+    box-shadow: #c4c4c418;
+}
+#navbar  .drop li:hover a{
+    color: #FD5F36;  
+}
+#navbar  .drop li a span{
+    opacity: 0;  
+    transition: all linear .4s;
+    visibility: hidden;
+    margin-right: -10px; 
+}
+#navbar  .drop li:hover span{
+    opacity: 1;
+    margin-right: 10px;
+    visibility: visible;
+}
+/* navbar part end */
+
+
+/* banner part start */
+#banner{
+    background-image: url(../images/bg.png);
+    background-repeat:no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 293px 0 297px 0; 
+    position: relative; 
+}
+#banner .marq-text {
+    position: absolute;
+    left: -15%;
+    bottom: 57%;
+    text-align: center;
+    transform: rotate(-90deg);
+}
+#banner .marq-text a{
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    color: #29313D; 
+    text-transform: lowercase; 
+    line-height: 100%;  
+    margin-right: 100px;
+}
+#banner .marq-text::after {
+    content: "";
+    position: absolute;
+    width: 48px;
+    height: 3px;
+    top: 47%;
+    left: -11%;
+    background-color: #29313D;
+}
+#banner .marq-text::before {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    top: 36%;
+    left: -6%;
+    background-color: #29313D;
+}
+#banner .marq-text a span{
+    margin-right: 20px;
+}
+#banner h1 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 64px; 
+    text-align: center;
+    text-transform: capitalize;
+    color: #29313D;
+    width: 650px;
+    margin: 0 auto;
+}
+#banner p {
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    text-align: center;
+    text-transform: capitalize;
+    color: #29313D;
+    width: 586px;
+    margin: 0 auto;
+    padding-top: 24px;
+    padding-bottom: 44px;
+    line-height: 200%;
+}
+#banner .banner-btn{ 
+    text-align: center;
+}
+#banner .banner-btn a{
+    padding: 14px 28px;
+    border:1px solid #FF5538;
+    color: #FF5538;
+    border-radius: 18px;
+    margin-right: 24px; 
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px; 
+    text-transform: capitalize;
+    transition: all linear .4s;
+    z-index: 1;
+}
+#banner .banner-btn a:hover{
+    background-color: #FF5538;
+    color: #fff;
+}
+#banner .banner-shape1{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#banner .banner-shape2{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+#banner .banner-shape3{
+    position: absolute;
+    bottom: 0;
+    right: 0;  
+}
+#banner .banner-shape3 img{ 
+        width: 516px;
+        height: 530px; 
+}
+#banner .banner-shape4 {
+    position: absolute;
+    bottom: 8%;
+    right: 8%;
+    animation: spin 4s linear infinite;
+}
+#banner .banner-shape5 {
+    position: absolute;
+    top: 11%;
+    left: 18%;
+    animation: spin 4s linear infinite;
+}
+#banner .banner-shape6 {
+    position: absolute;
+    top: 11%;
+    left: 43%;
+    animation: spin 4s linear infinite;
+}
+@keyframes spin{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes spin2{
+    100%{
+        transform: rotate(-360deg);
+    }
+}
+#banner .banner-shape7 {
+    position: absolute;
+    top: 37%;
+    left: 74%;
+    animation: spin2 4s linear infinite;
+}
+#banner .banner-shape8 {
+    position: absolute;
+    top: 15%;
+    left: 72%;
+    animation: wave2 3s linear infinite;
+}
+#banner .banner-shape9 {
+    position: absolute;
+    top: 23%;
+    left: 62%;
+    animation: wave2 3s linear infinite;
+}
+#banner .banner-shape10 {
+    position: absolute;
+    top: 23%;
+    left: 7%;
+    animation: wave 6s linear infinite;
+} 
+#banner .banner-shape10 img{ 
+        height: 421px;
+        width: 469px; 
+}
+@keyframes wave{  
+    0%{
+        transform: scale(1);
+    }
+    25%{
+        transform: scale(1.05);
+    }
+    50%{
+        transform: scale(1.1);
+    }
+    100%{
+        transform: scale(1);
+    } 
+}
+@keyframes wave2{ 
+    0%{
+        transform: scale(0.5);
+    }   
+    80%{
+        transform: scale(1);
+    }  
+    100%{
+        transform: scale(0.5);
+    }  
+} 
+#banner .banner-shape11 {
+    position: absolute;
+    top: 58%;
+    left: 10%;
+    animation: spin 4s linear infinite;
+} 
+#banner .banner-shape12 {
+    position: absolute;
+    top: 70%;
+    left: 5%;
+    animation: spin2 4s linear infinite;
+} 
+#banner .banner-shape13 {
+    position: absolute;
+    top: 75%;
+    left: 54%;
+    animation: spin2 4s linear infinite;
+}
+#banner .banner-shape14 {
+    position: absolute;
+    top: 55%;
+    left: 62%;
+    animation: spin 4s linear infinite;
+}
+#banner .banner-shape15 {
+    position: absolute;
+    top: 24%;
+    left: 21%;
+    animation: wave2 4s linear infinite;
+}
+#banner .banner-shape16 {
+    position: absolute;
+    top: 83%;
+    left: 5%;
+    animation: wave2 4s linear infinite;
+}
+#banner .banner-shape17 {
+    position: absolute;
+    top: 47%;
+    left: 10%;
+    animation: wave2 4s linear infinite;
+}
+#banner .banner-shape18 {
+    position: absolute;
+    top: 47%;
+    left: 30%;
+    animation: wave2 4s linear infinite;
+}
+#banner .banner-shape19 {
+    position: absolute;
+    top: 15%;
+    right:0; 
+}
+#banner .yellow{
+    position: absolute;
+    left: 0;
+    bottom: -16%;
+}
+/* banner part end */
+
+/* about-us part start */ 
+#about-us .about-details{
+    padding: 40px 16px 40px 30px;
+    background-color: #fff;
+    box-shadow: 0 44px 40px rgba(0, 0, 0, 0.02);
+    transform: translatey(-50%) scale(1); 
+}  
+#about-us .about-details:hover{
+    transform: translatey(-50%) scale(1.05); 
+}
+#about-us .about-details h2{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 28px; 
+    text-transform: capitalize;
+    color: #29313D;
+    margin-top: 34px;
+}
+#about-us .about-details p{
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 200%;
+    text-transform: capitalize;
+    color: #29313D;
+}
+
+/* about-us part end */
+
+/* digital part start */
+#digital{ 
+    margin-bottom: 140px; 
+    position: relative; 
+}
+#digital .digital-main{
+    position: relative;
+}
+#digital .digital-main .digital-shape {
+    position: absolute;
+    top: 80%;
+    left: 25%;
+    animation: spin 4s linear infinite;
+}
+#digital .digital-main .digital-shape2 {
+    position: absolute;
+    top: 50%;
+    right: 0%;
+    animation: spin2 4s linear infinite;
+}
+#digital .d-flex{
+    position: relative;
+}
+#digital .digital-shape3 {
+    position: absolute;
+    bottom: -19%;
+    right: 0; 
+    z-index: 999; 
+}
+#digital  .digital-shape4 {
+    position: absolute;
+    top: 85%;
+    left: 0;
+}
+#digital  .digital-shape5 {
+    position: absolute;
+    bottom: -26%;
+    left: 3%;
+    animation: spin 4s linear infinite;
+}
+#digital .digital-main h2{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 140%; 
+    text-transform: capitalize; 
+    color: #FF5538;
+}
+#digital .digital-main h3{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 140%; 
+    text-transform: capitalize; 
+    color: #29313D;
+    width: 400px;
+    margin-bottom: 60px;
+} 
+#digital .digital-left{
+    width: 50%;
+    height: 521px;  
+    background: #C4C4C4;
+    z-index: 999;
+}
+#digital .digital-left img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+#digital .digital-right {
+    position: relative;
+    padding: 64px 316px 0 90px;
+    width: 55%;
+    background-color: #FBF3F0;
+    z-index: 1; 
+} 
+#digital .digital-right::after {
+    position: absolute;
+    content: "";
+    top: -9%;
+    left: -10%;
+    width: 110%;
+    height: 120%;
+    background-color: #FBF3F0;
+    z-index: -1;
+}
+#digital .digital-right h2 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 140%;
+    text-transform: capitalize;
+    color: #29313D;
+    width: 555px;
+    margin-bottom: 20px;
+}
+#digital .digital-right p {
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 200%;
+    text-transform: capitalize;
+    color: #29313D;
+    width: 518px;
+    margin-bottom: 48px;
+}
+#digital .digital-btn a{
+    padding: 14px 28px;
+    background-color: #FF5538;
+    border:1px solid transparent;
+    color: #fff;
+    border-radius: 16px;
+    margin-right: 24px; 
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px; 
+    text-transform: capitalize;
+    transition: all linear .4s;
+}
+#digital .digital-btn a:hover{
+    border:1px solid #FF5538;
+    background-color: transparent;
+    color: #FF5538;
+}
+/* digital part end */
+
+/* experience part start */
+#experience{
+    margin-bottom: 120px;
+    position: relative;
+}
+#experience .experience-shape{
+    position: absolute;
+    bottom: -1%;
+    right: 5%;
+    animation: spin 4s linear infinite;
+}
+#experience .experience-text h2{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 140%; 
+    text-transform: capitalize; 
+    color: #FF5538;
+}
+#experience .experience-text p {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 140%;
+    text-transform: capitalize;
+    color: #29313D;
+    width: 664px;
+    margin-bottom: 60px;
+} 
+#experience .experience-btn a{
+    padding: 14px 28px;
+    background-color: #FF5538;
+    border:1px solid transparent;
+    color: #FFF;
+    border-radius: 16px;
+    margin-right: 24px; 
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px; 
+    text-transform: capitalize;
+    transition: all linear .4s; 
+}
+#experience .experience-btn a:hover{
+    border:1px solid #FF5538;
+    background-color: transparent;
+    color: #FF5538;
+}
+#experience .experience-details{
+    height: 458px; 
+    cursor: pointer;
+    background-color: #fff;
+    box-shadow: 0 44px 40px rgba(0, 0, 0, 0.04);
+}  
+#experience .experience-details:hover{
+    transform: scale(1.02);
+} 
+#experience .experience-details .experience-images{
+    height: 330px;
+    background-color: #C4C4C4;
+}
+#experience .experience-details .experience-images img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#experience .experience-details .images-text{
+    padding: 30px;
+}
+#experience .experience-details .images-text h2{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 140%; 
+    text-transform: capitalize; 
+    color: #29313D;
+} 
+#experience .experience-details .images-text p{ 
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 140%; 
+    text-transform: capitalize; 
+    color: #FF5538; 
+}
+/* experience part end */
+
+/* counter part start */
+#counter{
+    background-image: url(../images/background.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 120px;
+    padding-bottom: 141px;
+    position: relative; 
+    z-index: 999;
+}
+#counter .counter-shape{
+    position: absolute;
+    right: 0;
+    bottom: 0; 
+}
+#counter .counter-shape2 {
+    position: absolute;
+    left: 1%;
+    top: 30%; 
+    z-index: -1;
+    animation: wave2 4s linear infinite;
+}
+#counter .counter-shape3 {
+    position: absolute;
+    left: 4%;
+    top: 44%; 
+    animation: wave2 4s linear infinite;
+}
+#counter .counter-shape4 {
+    position: absolute;
+    left: 35%;
+    bottom: 8%;
+    animation: wave2 4s linear infinite;
+}
+#counter .counter-shape5 {
+    position: absolute;
+    left: 9%;
+    top: 7%;
+    animation: wave2 4s linear infinite;
+}
+#counter .counter-shape6 {
+    position: absolute;
+    right: 19%;
+    top: 16%;
+    animation: spin2 4s linear infinite;
+}
+#counter .client-text{
+    padding: 74px 60px;
+    background-color: #fff;
+    width: 259px;
+    margin-bottom: 30px;
+    margin-right: 30px;
+    z-index: 1;
+} 
+#counter .client-text h6 span{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 140%; 
+    text-align: center;
+    text-transform: capitalize; 
+    color: #29313D; 
+}
+#counter .client-text h6 p{
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%; 
+    text-align: center;
+    text-transform: capitalize; 
+    color: #29313D;
+}
+#counter .counter-text h2 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 140%;
+    text-transform: capitalize;
+    color: #29313D;
+    width: 439px;
+}
+#counter .counter-text{
+    margin-left: 100px;
+}
+#counter .counter-text p {
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 200%;
+    text-transform: capitalize;
+    color: #29313D;
+    width: 548px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+#counter .counter-btn a{
+    padding: 14px 28px;
+    background-color: #FF5538;
+    color: #fff;
+    border-radius: 16px;
+    margin-right: 24px; 
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px; 
+    text-transform: capitalize;
+    transition: all linear .4s; 
+}
+#counter .counter-btn a:hover{
+    border:1px solid #FF5538;
+    background-color: transparent;
+    color: #FF5538;
+}
+/* counter part end */
+
+/* global part start */
+#global{
+    padding: 120px 0;
+}
+#global h2 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 140%;
+    text-align: center;
+    text-transform: capitalize;
+    color: #29313D;
+    width: 826px;
+    margin: 0 auto;
+    margin-bottom: 60px;
+} 
+/* global part end */
+
+/* customer part start */
+#customer{
+    padding: 120px 0;
+    background-color: #FDF9F8;
+}
+#customer .customer-left h2{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 140%; 
+    text-transform: capitalize; 
+    color: #29313D;
+    margin-bottom: 60px;
+}
+
+#customer .customer-left .profile{
+    width: 75%;
+    margin-bottom: 60px;
+}
+#customer .customer-left .profile-details{
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    background-color: #C4C4C4;
+    margin-right: 28px; 
+}
+#customer .customer-left .profile-details img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+#customer .customer-left p {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    font-family: 'Nunito';
+    line-height: 180%;
+    text-transform: capitalize;
+    color: #29313D;
+    opacity: 0.8;
+    width: 756px;
+    margin-bottom: 61px;
+}
+#customer .customer-left span{
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 180%; 
+    text-transform: capitalize; 
+    color: #29313D;
+}
+#customer .customer-left span .right{
+    height: 64px;
+    width: 64px;
+    background-color: #FFDDD7;
+    border-radius: 15px;
+    color: #29313D;
+    font-size: 24px;
+    line-height: 64px;
+    text-align: center;
+    transition: all linear .4s;
+    cursor: pointer;
+}
+#customer .customer-left span .right:hover{
+    background-color: #FF5538;
+    color: #fff;
+}
+#customer .customer-left span .left{
+    height: 64px;
+    width: 64px;
+    background-color: #FFDDD7;
+    border-radius: 15px;
+    color: #29313D;
+    font-size: 24px;
+    line-height: 64px;
+    text-align: center;
+    transition: all linear .4s;
+    margin-left: 40px;
+    margin-right: 14px;
+    cursor: pointer;
+}
+#customer .customer-left span .left:hover{
+    background-color: #FF5538;
+    color: #fff;
+}
+#customer .customer-right{
+    width: 501px;
+    height: 557px;
+    background-color: #C4C4C4;
+    border-radius: 30px;
+    margin-left: 150px;
+}
+#customer .customer-right img{
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+    object-fit: cover;
+}
+/* customer part end */
+
+/* project part start */
+#project{
+    padding: 100px 0;
+    background-color: #FFD7C8;
+    position: relative;
+    z-index: 999;
+}
+#project .row{
+    border-bottom: 1px solid #29313D; 
+}
+#project p{
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 180%; 
+    text-transform: capitalize; 
+    color: #29313D; 
+    opacity: 0.8;
+    margin-top: 24px;
+}
+#project .project-shape{
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: -1;
+}
+#project .project-shape2 {
+    position: absolute;
+    top: 30%;
+    right: 3%;
+    animation: spin 4s linear infinite;
+}
+#project .project-left h3{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 140%;  
+    text-transform: capitalize; 
+    color: #29313D;
+}
+#project .project-left h2{
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 140%;  
+    text-transform: capitalize; 
+    color: #29313D;
+    margin-bottom: 48px;
+}
+#project .project-right a{
+    padding: 14px 28px;
+    background-color: #FF5538;
+    border:1px solid transparent;
+    color: #fff;
+    border-radius: 16px;
+    margin-right: 24px; 
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px; 
+    text-transform: capitalize;
+    transition: all linear .4s; 
+    z-index: 1;
+}
+#project .project-right a:hover{
+    background-color: transparent;
+    border:1px solid #FF5538;
+    color: #FF5538;
+}
+/* project part end */
+
+/* footer part end */
+#footer{
+    padding: 140px 0 57px 0;
+    background-color: #fff;
+}
+#footer p{
+    margin-top: 44px;
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 180%;
+    text-transform: capitalize;
+    color: #29313D;
+    width: 482px;
+    opacity: 0.9;
+}  
+#footer .footer-text h5{
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 24px; 
+    text-transform: capitalize; 
+    color: #29313D;
+    margin-bottom: 48px;
+}
+#footer .footer-text ul li{
+    margin-top: 30px;
+    margin-left: 5px;
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%; 
+    text-transform: capitalize; 
+    color: #29313D;
+    cursor: pointer;
+}
+#footer .footer-text ul li:hover{
+    color: #FF5538;  
+} 
+#footer .bottom{
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 180%; 
+    text-transform: capitalize; 
+    color: #29313D; 
+    opacity: 0.9;
+    margin-top: 80px;
+    cursor: pointer;
+    transition: all linear .4s;
+}
+#footer .bottom:hover{
+    color: #FD5F36;
+}
+/* footer part end */
